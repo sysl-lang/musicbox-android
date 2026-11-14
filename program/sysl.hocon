@@ -13,10 +13,10 @@ package {
 // musicbox is named on its own because this program imports it for `parse`; one build carries one
 // version of a package, the newest any manifest names.
 dependencies {
-  skitter            { git = "github.com/sysl-lang/skitter", version = "0.3.7" }
-  sdl3               { git = "github.com/sysl-lang/sdl3", version = "0.3.25" }
+  skitter            { git = "github.com/sysl-lang/skitter", version = "0.3.8" }
+  sdl3               { git = "github.com/sysl-lang/sdl3", version = "0.3.27" }
   musicbox         { git = "github.com/sysl-lang/musicbox", version = "0.1.8" }
-  musicbox-miniaudio { git = "github.com/sysl-lang/musicbox-miniaudio", version = "0.1.5" }
+  musicbox-miniaudio { git = "github.com/sysl-lang/musicbox-miniaudio", version = "0.1.6" }
 }
 
 // What SDL3 and miniaudio require, restated because a program reaching a gated module has to say so
